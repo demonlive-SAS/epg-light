@@ -119,7 +119,8 @@ URLS = [
     'https://iptv-epg.org/files/epg-ve.xml',
     'https://iptv-epg.org/files/epg-zw.xml',
     'https://github.com/demonlive-SAS/localnowgen/raw/refs/heads/main/epg.xml', 
-    'https://github.com/demonlive-SAS/demon_roku/raw/refs/heads/main/playlists/roku_all.xml.gz', 
+    'https://github.com/demonlive-SAS/demonfast/raw/refs/heads/main/roku_epg.xml.gz', 
+    'https://github.com/demonlive-SAS/demonfast/raw/refs/heads/main/tubi.xml.gz', 
 ]
 
 # Remove exact duplicate URLs while preserving order
