@@ -26,11 +26,6 @@ OUTPUT_FILE_GZ = os.path.join(OUTPUT_DIR, f"{NAME}-epg.xml.gz")
 URLS = [
     'https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz',
-    'https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_TBNPLUS1.xml.gz',
     'http://platinumxmedia.xyz:80/xmltv.php?username=Limitless_discord&password=jKJvVnMHB6mhwrqBRwhCumNLJDUSAt',
